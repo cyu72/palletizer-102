@@ -2,7 +2,7 @@
   "$schema": "https://dl.viam.dev/module.schema.json",
   "module_id": "mightyredrover:palletizer-102",
   "visibility": "private",
-  "url": "",
+  "url": "https://github.com/cyu72/palletizer-102",
   "description": "A palletizer service that picks boxes from a pick-station and packs them onto a pallet in a configurable pattern.",
   "markdown_link": "README.md",
   "entrypoint": "dist/main",
